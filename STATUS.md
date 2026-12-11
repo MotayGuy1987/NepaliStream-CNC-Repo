@@ -4,8 +4,8 @@
 
 | Metric | Value |
 |---|---:|
-| Last monitor update (UTC) | 2026-12-10 15:34:54 UTC |
-| Latest decode workflow | [48452141709](https://github.com/MotayGuy1987/NepaliStream-CNC-Repo/actions/runs/48452141709) |
+| Last monitor update (UTC) | 2026-12-11 07:46:35 UTC |
+| Latest decode workflow | [48588624452](https://github.com/MotayGuy1987/NepaliStream-CNC-Repo/actions/runs/48588624452) |
 | Latest workflow status | **completed** |
 | Latest workflow conclusion | **failure** |
 | Decoded  archives | 119 |
